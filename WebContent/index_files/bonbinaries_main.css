@@ -1,0 +1,511 @@
+
+* {
+	margin: 0;
+	padding: 0
+}
+
+body {
+	font-size: .75em;
+	font-family: Arial, Helvetica, Sans-Serif;
+	margin: 0;
+	padding: 0
+}
+
+a:link {
+	color: #034af3;
+	text-decoration: underline
+}
+
+a:visited {
+	color: #505abc
+}
+
+a:hover {
+	color: #1d60ff;
+	text-decoration: none
+}
+
+a:active {
+	color: #12eb87
+}
+
+p,ul {
+	margin-bottom: 20px
+}
+
+h1,h2,h3,h4,h5,h6 {
+	font-size: 1.5em;
+	color: #000;
+	font-family: Arial, Helvetica, sans-serif
+}
+
+h1 {
+	font-size: 2em;
+	padding-bottom: 0;
+	margin-bottom: 0
+}
+
+h2 {
+	padding: 0 0 10px
+}
+
+h3 {
+	font-size: 1.2em
+}
+
+h4 {
+	font-size: 1.1em
+}
+
+h5,h6 {
+	font-size: 1em
+}
+
+.rightColumn>h1,.rightColumn>h2,.leftColumn>h1,.leftColumn>h2 {
+	margin-top: 0
+}
+
+#main {
+	padding: 30px 30px 15px;
+	margin-bottom: 30px;
+	_height: 1px
+}
+
+fieldset {
+	margin: 1em 0;
+	padding: 1em;
+	border: 1px solid #CCC
+}
+
+fieldset p {
+	margin: 2px 12px 10px 10px
+}
+
+legend {
+	font-size: 1.1em;
+	font-weight: 600;
+	padding: 2px 4px 8px
+}
+
+input[type="text"] {
+	width: 200px;
+	border: 1px solid #CCC
+}
+
+input[type="password"] {
+	width: 200px;
+	border: 1px solid #CCC
+}
+
+table {
+	border: solid 1px #e8eef4;
+	border-collapse: collapse
+}
+
+table td {
+	padding: 5px;
+	border: solid 1px #e8eef4
+}
+
+table th {
+	padding: 6px 5px;
+	text-align: left;
+	background-color: #e8eef4;
+	border: solid 1px #e8eef4
+}
+
+.clear {
+	clear: both
+}
+
+.error {
+	color: Red
+}
+
+div#title {
+	display: block;
+	float: left;
+	text-align: left
+}
+
+#logindisplay {
+	display: block;
+	margin-right: 15px;
+	position: fixed;
+	right: 20px;
+	top: 0;
+	z-index: 3000
+}
+
+.ie.legacy #logindisplay {
+	position: absolute
+}
+
+#logindisplay a {
+	display: block;
+	width: 103px;
+	height: 20px
+}
+
+#login-link {
+	background-image: url("../images/tabs/tab_login.png")
+}
+
+#logoff-link {
+	background-image: url("../images/tabs/tab_logoff.png")
+}
+
+.field-validation-error {
+	color: red
+}
+
+.field-validation-valid {
+	display: none
+}
+
+.input-validation-error {
+	border: 1px solid red;
+	background-color: #fee
+}
+
+.validation-summary-errors {
+	font-weight: 700;
+	color: red
+}
+
+.validation-summary-valid {
+	display: none
+}
+
+.display-label,.editor-label,.display-field,.editor-field {
+	margin: .5em 0
+}
+
+.text-box {
+	width: 30em
+}
+
+.text-box.multi-line {
+	height: 6.5em
+}
+
+.tri-state {
+	width: 6em
+}
+
+.ui-flyout-background {
+	background-color: #a0a0a0
+}
+
+.message-body {
+	border: 1px solid #ddd;
+	background: #ffa;
+	padding: 20px;
+	color: #000;
+	max-width: 250px;
+	border-radius: 7px;
+	-moz-border-radius: 7px;
+	-webkit-border-radius: 7px
+}
+/* Needed */
+.widget-container .widget-title {
+	font-size: 16px;
+	margin-bottom: 5px;
+	line-height: 30px
+}
+/* Needed */
+.widget-container .navigation {
+	position: absolute;
+	right: 0;
+	bottom: 30px;
+	text-align: right
+}
+
+.legacy.ie .widget-container .navigation {
+	top: 0;
+	right: 20px;
+	margin-top: -5px
+}
+/* Needed */
+.widget-container .widget-title-icon {
+	vertical-align: bottom;
+	margin-bottom: 5px
+}
+/* Needed */
+.widget-container .close {
+	background: transparent url("../images/icons/icon_close-widget.gif")
+		no-repeat 50% 50%;
+	height: 23px;
+	width: 23px;
+	text-indent: 9000em;
+	overflow: hidden;
+	position: absolute;
+	display: block;
+	right: 0;
+	top: 0
+}
+/* Needed */
+.widget-container .close {
+	text-indent: 9000em;
+	overflow: hidden;
+	position: absolute;
+	display: block;
+	right: 0;
+	top: 0
+}
+
+.admin .widget-container .close {
+	background: transparent url("../images/icons/icon_close-widget.gif")
+		no-repeat 50% 50%;
+	height: 23px;
+	width: 23px
+}
+/* Needed */
+.non-admin .widget-container .close {
+	background: transparent url("./close.png");
+	height: 24px;
+	width: 24px
+}
+/* Needed */
+.widget-container .title-bar {
+	margin: 0 0 20px;
+	clear: both;
+	overflow: hidden;
+	border-bottom: 1px solid;
+	position: relative
+}
+/* Needed */
+.widget-container .widget-user-button {
+	border: 0 solid #fff;
+	cursor: pointer;
+	background-color: transparent
+}
+/* Needed */
+.widget-container .widget-user-button.submit {
+	background-image: url("./submit.png");
+	width: 95px;
+	height: 35px
+}
+/* Needed */
+.widget-container .widget-user-button.submit:hover {
+	background-image: url("./submit_h.png")
+}
+
+#sharePanel {
+	position: absolute;
+	top: 25px;
+	right: 20px
+}
+
+html,body {
+	min-height: 100%;
+	height: 100%;
+	overflow: auto
+}
+
+body {
+	color: #fff
+}
+
+.ie.legacy .site-wrapper {
+	position: absolute;
+	height: 100%;
+	width: 100%;
+	overflow: hidden
+}
+
+.ie.legacy .ss-background {
+	position: absolute
+}
+
+.ie.legacy .page {
+	position: absolute;
+	top: 0;
+	bottom: 0;
+	left: 0;
+	right: 0;
+	width: 100%;
+	height: 100%;
+	overflow: hidden
+}
+
+.compliant .page {
+	margin-left: auto;
+	margin-right: auto;
+	position: fixed;
+	top: 0;
+	bottom: 0;
+	left: 0;
+	right: 0
+}
+
+.legacy.ie #content {
+	position: absolute;
+	top: 0;
+	bottom: 0;
+	left: 0;
+	right: 0;
+	height: 100%;
+	width: 100%;
+	overflow: auto
+}
+
+/* Needed */
+.accordion-button {
+	display: none
+}
+
+#ss-name {
+	font-weight: 400;
+	font-size: 40pt;
+	text-rendering: optimizeLegibility;
+	cursor: default;
+	word-wrap: break-word;
+	line-height: 1em
+}
+
+#ss-description {
+	word-wrap: break-word;
+	text-rendering: optimizeLegibility;
+	line-height: 1.1em
+}
+/* Needed */
+.ssWidgetBox {
+	padding: 20px;
+	position: relative;
+	overflow-x: hidden;
+	overflow-y: visible
+}
+
+.compliant .layout1-l,.compliant .layout1-c,.compliant .layout1-r {
+	overflow-x: hidden;
+	overflow-y: auto
+}
+
+.compliant .layout1-l #content,.compliant .layout1-r #content {
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	min-width: 990px
+}
+
+.compliant .page.layout1-c {
+	position: absolute
+}
+
+.compliant .layout1-c #content {
+	width: 1024px;
+	height: 100%;
+	margin: 0 auto
+}
+/* Needed */
+.layout1-l #ss-mainContainer {
+	left: 15px
+}
+/* Needed */
+.layout1-r #ss-mainContainer {
+	right: 24px
+}
+
+.layout1-c #ss-mainContainer {
+	margin-left: 15px
+}
+/* Needed */
+.layout1-l #ss-mainContainer,.layout1-r #ss-mainContainer,.layout1-c #ss-mainContainer
+	{
+	width: 460px;
+	position: absolute;
+	top: 15%;
+	padding: 0
+}
+/* Needed */
+.legacy.ie .layout1-l #ss-mainContainer,.legacy.ie .layout1-r #ss-mainContainer,.legacy.ie .layout1-c #ss-mainContainer
+	{
+	position: absolute
+}
+/* Needed */
+.layout1-l #ss-about,.layout1-r #ss-about,.layout1-c #ss-about {
+	border-top-left-radius: 10px;
+	border-top-right-radius: 10px;
+	-moz-border-radius-topleft: 10px;
+	-moz-border-radius-topright: 10px;
+	-webkit-background-clip: padding-box
+}
+/* Needed */
+.layout1-l #ss-about.no-launcher,.layout1-r #ss-about.no-launcher,.layout1-c #ss-about.no-launcher
+	{
+	border-radius: 10px !important;
+	-moz-border-radius: 10px !important;
+	-webkit-background-clip: padding-box
+}
+/* Needed */
+.layout1-l #ss-name,.layout1-r #ss-name,.layout1-c #ss-name {
+	margin: 0;
+	padding: 15px 15px 0
+}
+/* Needed */
+.layout1-l #ss-description,.layout1-r #ss-description,.layout1-c #ss-description
+	{
+	margin: 0;
+	padding: 0 15px 15px
+}
+/* Needed */
+.layout1-l #ss-launcher,.layout1-r #ss-launcher,.layout1-c #ss-launcher
+	{
+	font-size: 14px;
+	padding: 20px;
+	margin-top: -10px;
+	border-radius: 10px;
+	-moz-border-radius: 10px;
+	-webkit-background-clip: padding-box
+}
+
+.layout1-l #ss-launcher ul,.layout1-r #ss-launcher ul,.layout1-c #ss-launcher ul
+	{
+	list-style: none;
+	margin-bottom: 0
+}
+/* Needed */
+.layout1-l #ss-widgetContainer,.layout1-l #widgetContainerGhost {
+	right: 64px
+}
+/* Needed */
+.layout1-r #ss-widgetContainer,.layout1-r #widgetContainerGhost {
+	left: 15px
+}
+/* Needed */
+.layout1-c #ss-widgetContainer,.layout1-c #widgetContainerGhost {
+	margin: 0 0 0 490px
+}
+/* Needed */
+.layout1-l #ss-widgetContainer,.layout1-r #ss-widgetContainer,.layout1-c #ss-widgetContainer,.layout1-l #widgetContainerGhost,.layout1-r #widgetContainerGhost,.layout1-c #widgetContainerGhost
+	{
+	width: 430px;
+	top: 50px;
+	position: absolute;
+	padding: 0
+}
+
+/* Needed */
+.layout1-l .ssWidgetBox,.layout1-c .ssWidgetBox,.layout1-r .ssWidgetBox,.layout1-l #ss-widgetContainer,.layout1-r #ss-widgetContainer,.layout1-c #ss-widgetContainer,.layout1-l #widgetContainerGhost,.layout1-r #widgetContainerGhost,.layout1-c #widgetContainerGhost
+	{
+	border-radius: 10px;
+	-moz-border-radius: 10px;
+	-webkit-background-clip: padding-box
+}
+
+.layout2-l,.layout2-c,.layout2-r {
+	overflow-x: hidden;
+	overflow-y: auto
+}
+
+.compliant .layout2-l #content,.compliant .layout2-r #content {
+	width: 100%
+}
+
+.compliant .layout2-c #content {
+	width: 600px;
+	height: 100%;
+	margin: 0 auto;
+	position: relative
+}
