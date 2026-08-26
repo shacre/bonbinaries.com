@@ -4,25 +4,55 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Not found · BonBinaries</title>
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Segoe UI", system-ui, sans-serif;
+      background: #0e1116;
+      color: #e8eaed;
+    }
+    .wrap { width: min(52rem, calc(100% - 2.5rem)); margin: 0 auto; }
+    header { border-bottom: 1px solid #2a313c; padding: 1.1rem 0; }
+    .wordmark {
+      color: #e8eaed;
+      text-decoration: none;
+      font-family: Georgia, serif;
+      font-size: 1.15rem;
+    }
+    main { padding: 3.5rem 0; }
+    h1 {
+      font-family: Georgia, serif;
+      font-weight: 400;
+      font-size: clamp(2rem, 5vw, 3rem);
+    }
+    a { color: #7eb6ff; }
+  </style>
 </head>
 <body>
-  <header class="site-header">
+  <header>
     <div class="wrap">
-      <a class="wordmark" href="/">BonBinaries</a>
-      <nav aria-label="Primary">
-        <a href="/">Home</a>
-        <a href="/aunt-glorias-solitaire/">Apps</a>
-        <a href="mailto:info@bonbinaries.com">Contact</a>
-      </nav>
+      <a class="wordmark" id="home-mark" href="./">BonBinaries</a>
     </div>
   </header>
   <main class="wrap">
-    <section class="hero">
-      <h1>Page not found.</h1>
-      <p class="lede"><a href="/">Back to BonBinaries</a></p>
-    </section>
+    <h1>Page not found.</h1>
+    <p><a id="home-link" href="./">Back to BonBinaries</a></p>
   </main>
+  <script>
+    (function () {
+      var root = "./";
+      if (location.hostname.indexOf("github.io") !== -1) {
+        var parts = location.pathname.split("/").filter(Boolean);
+        if (parts.length) root = "/" + parts[0] + "/";
+      } else {
+        root = "/";
+      }
+      document.getElementById("home-mark").href = root;
+      document.getElementById("home-link").href = root;
+    })();
+  </script>
 </body>
 </html>

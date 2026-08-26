@@ -8,6 +8,10 @@ Static site for [BonBinaries](https://bonbinaries.com/), hosted on GitHub Pages.
 
 This replaced a 2010 JSP splash site. There is no server-side code.
 
+Links are relative so the site works both on the GitHub project URL
+(`https://<you>.github.io/bonbinaries.com/`) and on `https://bonbinaries.com/`
+once DNS is pointed at Pages.
+
 ## Push to GitHub Pages
 
 1. Create a GitHub repository. A repo named `bonbinaries.com` is the usual choice.
