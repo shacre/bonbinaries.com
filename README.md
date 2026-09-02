@@ -4,7 +4,7 @@ Static site for [BonBinaries](https://bonbinaries.com/), hosted on GitHub Pages.
 
 - `/` — studio landing page
 - `/aunt-glorias-solitaire/` — app page
-- `/aunt-glorias-solitaire/privacy/` — privacy policy for Google Play
+- `/aunt-glorias-solitaire/privacy/` — privacy policy for Google Play (HTML generated from `AuntGloriasSolitaire2/store/privacy-policy.md` via `store/publish_privacy.py`)
 
 This replaced a 2010 JSP splash site. There is no server-side code.
 
