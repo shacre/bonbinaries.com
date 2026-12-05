@@ -1,13 +1,13 @@
 :root {
-  --bg: #0e1116;
-  --bg-elevated: #171b22;
-  --text: #e8eaed;
-  --muted: #9aa3ad;
-  --line: #2a313c;
-  --accent: #7eb6ff;
-  --accent-strong: #c8e0ff;
+  --bg: #021639;
+  --bg-elevated: #0a2348;
+  --text: #f3f6fb;
+  --muted: #b4c2d4;
+  --line: rgba(255, 255, 255, 0.14);
+  --accent: #9ec0ff;
+  --accent-strong: #eaf2ff;
   --felt: #2e7a27;
-  --max: 52rem;
+  --max: 56rem;
 }
 
 *,
@@ -27,7 +27,9 @@ body {
   font-size: 1.05rem;
   line-height: 1.6;
   color: var(--text);
-  background: var(--bg);
+  background:
+    radial-gradient(ellipse 70% 42% at 12% -8%, rgba(120, 164, 214, 0.16), transparent 58%),
+    var(--bg);
 }
 
 a {
@@ -38,6 +40,12 @@ a {
 
 a:hover {
   color: var(--accent-strong);
+}
+
+a:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 3px;
+  border-radius: 2px;
 }
 
 .wrap {
@@ -52,7 +60,7 @@ a:hover {
 
 .site-header {
   border-bottom: 1px solid var(--line);
-  padding: 1.1rem 0;
+  padding: 0.85rem 0;
 }
 
 .site-header .wrap,
@@ -64,11 +72,31 @@ a:hover {
 }
 
 .wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  min-width: 0;
   color: var(--text);
   text-decoration: none;
   font-family: Georgia, "Iowan Old Style", Palatino, serif;
-  font-size: 1.15rem;
+  font-size: 1.2rem;
   letter-spacing: 0.02em;
+}
+
+.wordmark img,
+.footer-brand img {
+  display: block;
+  flex: none;
+}
+
+.wordmark img {
+  width: 1.56rem;
+  height: 2.65rem;
+}
+
+.footer-brand img {
+  width: 1rem;
+  height: 1.7rem;
 }
 
 .wordmark:hover {
@@ -77,7 +105,10 @@ a:hover {
 
 nav {
   display: flex;
-  gap: 1.25rem;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.25rem;
+  min-width: 0;
+  max-width: 100%;
 }
 
 nav a {
@@ -92,6 +123,14 @@ nav a[aria-current="page"] {
 
 main {
   padding: 3.5rem 0 4.5rem;
+}
+
+.brand-lockup {
+  display: block;
+  width: 100%;
+  max-width: 34rem;
+  height: auto;
+  margin: 0 0 1.85rem;
 }
 
 .hero h1 {
@@ -125,6 +164,11 @@ h2 {
 .prose p,
 .prose li {
   color: var(--muted);
+}
+
+.prose a,
+.site-footer a {
+  overflow-wrap: anywhere;
 }
 
 .prose p {
@@ -180,6 +224,12 @@ h2 {
   font-size: 1.1rem;
 }
 
+.footer-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
 .site-footer {
   border-top: 1px solid var(--line);
   padding: 1.25rem 0 2rem;
@@ -231,10 +281,21 @@ h2 {
 }
 
 @media (max-width: 640px) {
+  .wrap {
+    width: auto;
+    margin-left: 1.25rem;
+    margin-right: 1.25rem;
+  }
+
   .site-header .wrap,
   .site-footer .wrap {
     flex-direction: column;
     align-items: flex-start;
+  }
+
+  .site-header nav,
+  .site-footer nav {
+    width: 100%;
   }
 
   .card {
