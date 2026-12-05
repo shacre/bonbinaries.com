@@ -11,3 +11,5 @@ Carriers are not liable for delayed or undelivered messages.
 As always, message and data rates may apply for any messages sent to you from us and to us from you. Message frequency varies. If you have any questions about your text plan or data plan, it is best to contact your wireless provider.
 
 Information collected through this messaging program is handled as described in the BON BINARIES LLC Privacy Policy.
+
+Opt-in data will not be shared with third parties. BON BINARIES LLC will not sell or share SMS opt-in information with third-party companies for marketing purposes.
