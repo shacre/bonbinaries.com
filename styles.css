@@ -196,6 +196,15 @@ h2 {
   color: var(--text);
 }
 
+.exact {
+  margin: 0;
+  font-family: inherit;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  color: var(--text);
+}
+
 .legal h1 {
   margin: 0 0 0.4rem;
   font-family: Georgia, "Iowan Old Style", Palatino, serif;
